@@ -1,0 +1,81 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: var(--font-nunito), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-outfit), ui-sans-serif, system-ui, sans-serif;
+  --color-brand: var(--brand);
+  --color-brand-dark: var(--brand-dark);
+  --color-mint: var(--mint);
+  --color-violet-soft: var(--violet-soft);
+  --color-violet: var(--violet);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-foreground: var(--foreground);
+  --color-background: var(--background);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+}
+
+:root {
+  color-scheme: light;
+  --background: #f4f8f6;
+  --foreground: #0f3b36;
+  --card: #ffffff;
+  --card-foreground: #0f3b36;
+  --popover: #ffffff;
+  --popover-foreground: #0f3b36;
+  --primary: #0f7a68;
+  --primary-foreground: #ffffff;
+  --secondary: #eef5f2;
+  --secondary-foreground: #0f3b36;
+  --muted: #eef5f2;
+  --muted-foreground: #6b8580;
+  --accent: #e4f4ee;
+  --accent-foreground: #0f3b36;
+  --destructive: #c2410c;
+  --border: #e3ece8;
+  --input: #dbe7e2;
+  --ring: #1a9e7e;
+  --radius: 0.75rem;
+  --brand: #1a9e7e;
+  --brand-dark: #123f3a;
+  --mint: #e4f4ee;
+  --violet-soft: #eef0fe;
+  --violet: #4f46e5;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background font-sans text-foreground;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-heading;
+  }
+}
